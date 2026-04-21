@@ -1,0 +1,13 @@
+# BetterTrack
+
+## Proposal
+
+    The Daily Betterment Web App is a personal journal and progress tracker designed to help users monitor their daily routines, fitness activities, and wellness goals. The purpose of this application is to encourage consistency, promote self-improvement, and offer a clear visual of their personal growth over time.
+
+    Upon visiting the login screen, users will be greeted with a motivational “Quote of the Day” (QOTD), retrieved from an external API. Login authorization ensures that each user’s journal and calendar entries are private and secure. Once logged in, users will access a calendar interface where each day is represented by a container. These containers will allow users to add, modify, or delete tasks and logs associated with that date. Each task will be represented by a card containing customizable fields such as title, quantity, weight, and notes—suitable for tracking exercises, wellness check-ins, or any measurable habit.
+
+    The application will utilize React components for modular design, with state management through the useState and useEffect hooks to ensure reactivity and dynamic updates across the calendar view. Conditional rendering will manage the display of editable task cards and calendar summaries. For future scalability, routing may be implemented using react-router-dom to allow seamless navigation between views like calendar, insights, and settings.
+
+    For styling, I will be leaning primarily into SASS, as that has been a focus in other courses this semester, in a single file and using ids and class names throughout the app to ensure a cohesive and visually appealing design.
+
+    Stretch goals include integrating with Google Calendar to export tracked tasks into calendar events and enabling smart suggestions to re-add tasks from previous sessions for habit reinforcement.
