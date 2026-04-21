@@ -1,5 +1,7 @@
 # BetterTrack
 
+Site is hosted through Netlify here: <a href="https://bettertrack.netlify.app/" target="_blank">https://bettertrack.netlify.app/</a>
+
 ## Proposal
 
     The Daily Betterment Web App is a personal journal and progress tracker designed to help users monitor their daily routines, fitness activities, and wellness goals. The purpose of this application is to encourage consistency, promote self-improvement, and offer a clear visual of their personal growth over time.
