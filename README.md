@@ -11,3 +11,11 @@
     For styling, I will be leaning primarily into SASS, as that has been a focus in other courses this semester, in a single file and using ids and class names throughout the app to ensure a cohesive and visually appealing design.
 
     Stretch goals include integrating with Google Calendar to export tracked tasks into calendar events and enabling smart suggestions to re-add tasks from previous sessions for habit reinforcement.
+
+## Project Reflections
+
+Throughout the development of this project, I focused on building a clean and functional user experience while integrating dynamic features such as a Quote of the Day component. One of the main challenges I encountered was working with external APIs, particularly handling issues like failed requests and CORS restrictions. This required me to rethink my approach and implement a reliable fallback system to ensure the application remained stable even when the API was unavailable.
+
+Another challenge was managing React state correctly. I initially ran into issues with updating state during the render phase, which led to unintended re-renders. Resolving this helped reinforce best practices around using hooks like useEffect for side effects and keeping rendering logic pure.
+
+In the future, I would like to improve this project by adding animations for smoother UI transitions, caching API responses to reduce unnecessary requests, and likely adding additional categories for the calendar tasks.
